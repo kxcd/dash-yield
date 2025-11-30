@@ -8,7 +8,8 @@ Run locally:
 
 (This repo contains PHP frontend files; see compute.php for backend JSON.)
 
-Requires .config (not included) to define vars for
+Requires .config (not included) to define vars for:
+
     $urlDC
 	$userDC
 	$passwordDC
